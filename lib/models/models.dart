@@ -1,0 +1,12 @@
+export 'academic_result.dart';
+export 'admin_user.dart';
+export 'attendance_record.dart';
+export 'auth_session.dart';
+export 'course.dart';
+export 'enrollment.dart';
+export 'entity.dart';
+export 'person.dart';
+export 'reports.dart';
+export 'student.dart';
+export 'teacher.dart';
+export 'user_account.dart';

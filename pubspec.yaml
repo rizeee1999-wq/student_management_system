@@ -1,0 +1,18 @@
+name: student_management_system
+description: >-
+  Project 01: Student Information Management System - A modular Dart console
+  application with OOP design, REST API integration, JSON processing, and
+  role-based access control.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  crypto: ^3.0.6
+  http: ^1.2.2
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.25.8

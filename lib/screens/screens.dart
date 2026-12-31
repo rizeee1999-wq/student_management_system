@@ -1,0 +1,11 @@
+export 'academic_result_screen.dart';
+export 'attendance_screen.dart';
+export 'course_screen.dart';
+export 'enrollment_screen.dart';
+export 'login_screen.dart';
+export 'menu_screen.dart';
+export 'report_screen.dart';
+export 'role_dashboards.dart';
+export 'student_screen.dart';
+export 'teacher_screen.dart';
+export 'user_management_screen.dart';

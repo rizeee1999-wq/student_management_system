@@ -1,0 +1,9 @@
+include: package:lints/recommended.yaml
+
+linter:
+  rules:
+    prefer_final_locals: true
+    prefer_single_quotes: true
+    unawaited_futures: true
+    # Intentional private-field encapsulation with explicit getters/setters
+    unnecessary_getters_setters: false
